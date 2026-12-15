@@ -1,32 +1,39 @@
-# ZENYTH — clan website
+# ZENYTH — Roblox Dueling Grounds clan site
 
-Static single page site for ZENYTH, a Roblox Dueling Grounds clan. Chrome-on-black theme built from the clan emblem.
-
-## Open it
-
-Double-click `index.html`, or visit the GitHub Pages link for this repo. No build step, no dependencies.
+A single-page static website for ZENYTH, a Roblox Dueling Grounds clan. The style is chrome on black. There is no framework and no build step.
 
 ## Files
 
-- `index.html` — all sections and copy, with `PLACEHOLDER` comments
-- `styles.css` — black and chrome palette, layout, responsive rules
-- `script.js` — mobile menu, scroll reveal, tryout form validation
-- `assets/zenyth-logo.png` — clan emblem
+- `index.html` — all sections and copy
+- `styles.css` — theme, layout and responsive rules
+- `script.js` — mobile menu, scroll reveal, tryout form validation, logo fallback
+- `assets/zenyth-logo.png` — clan emblem (nav, hero, footer). This file is not in the repo yet. The page shows a plain "Z" stand-in until the PNG is added.
 
-## Placeholders to fill in
+## How to open
 
-1. Clan tag — `[Z]` in the nav and footer
-2. Roster — 8 member cards (name, role, rank)
-3. Leadership — 4 seats that read `VACANT SEAT`
-4. Numbers — community members, verified roster, active squads
-5. War record — `0–0` in the stats band
-6. Discord invite link — nav button, hero CTA, footer, affiliations row
-7. Social links — Roblox group, YouTube, Instagram, TikTok
-8. Server regions — footer line `NA EAST · EU WEST · ASIA`
-9. Tryout form endpoint — `TODO` in `script.js`
+- Double-click `index.html`, or
+- Run a local server in this folder: `python3 -m http.server 3000`, then open `http://localhost:3000`.
 
-Every placeholder is marked in the HTML with a comment like `<!-- PLACEHOLDER: ... -->`.
+The site also works on any static host, such as GitHub Pages.
 
-## Notes
+## Placeholders that need real data
 
-ZENYTH is an independent community clan. It is not affiliated with or endorsed by Roblox Corporation.
+Search for `PLACEHOLDER` in `index.html` and `TODO` in `script.js`.
+
+- Clan tag: `[Z]` (nav and footer)
+- Member names, roles and ranks: 8 roster cards
+- Leadership names: 4 seats read "VACANT SEAT"
+- Member counts: Community Members, Verified Roster, Active Squads (now `0`)
+- War record: `0–0` in the stats band
+- Discord invite link: nav button, hero CTA, footer, affiliations
+- Social links: Roblox group, YouTube, Instagram, TikTok
+- Server regions: footer line
+- Tryout form endpoint: `TODO` block in `script.js`
+
+## Safety
+
+ZENYTH staff will never ask for a Roblox password, account PIN, email codes or ROBLOSECURITY cookie.
+
+## Disclaimer
+
+ZENYTH is an independent gaming clan. ZENYTH is not affiliated with, endorsed by or sponsored by Roblox Corporation or the developers of Roblox Dueling Grounds.
