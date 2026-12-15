@@ -4,305 +4,465 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZENYTH — Roblox Dueling Grounds Clan</title>
-<meta name="description" content="ZENYTH is a Roblox Dueling Grounds clan built on discipline, loyalty and clean duels. Join the Discord, apply for tryouts, meet the roster.">
+<meta name="description" content="ZENYTH is a Roblox Dueling Grounds clan built for players who want a real team. Weekly scrims, coaching and open tryouts for Season 2026.">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="ZENYTH — Roblox Dueling Grounds Clan">
-<meta property="og:description" content="At the top there is one name.">
-<meta property="og:image" content="assets/zenyth-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="icon" href="assets/zenyth-logo.png">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="#top" aria-label="ZENYTH home">
-      <img src="assets/zenyth-logo.png" alt="ZENYTH clan emblem" width="32" height="32">
+<!--
+  ============================================================
+  ZENYTH — EDITABLE CONTENT MAP
+  Search for "PLACEHOLDER" to find every value that needs real data.
+  ------------------------------------------------------------
+  ASSET: clan emblem ............... assets/zenyth-logo.png (nav, hero, footer)
+  PLACEHOLDER: clan tag ................ [Z]  (nav + footer)
+  PLACEHOLDER: Discord invite link ..... https://discord.gg/  (nav, hero, join, footer, affiliations)
+  PLACEHOLDER: Roblox group link ....... footer + affiliations
+  PLACEHOLDER: social links ............ YouTube, Instagram, TikTok (affiliations + footer)
+  PLACEHOLDER: leadership names ........ all seats read "VACANT SEAT"
+  PLACEHOLDER: roster names + ranks .... all cards read "MEMBER NAME"
+  PLACEHOLDER: member counts ........... stats band + roster header (currently 0 / —)
+  PLACEHOLDER: server regions .......... footer
+  PLACEHOLDER: form endpoint ........... script.js line marked TODO
+  ============================================================
+-->
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="sky" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===================== HEADER / NAV ===================== -->
+<header class="site-header" id="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="#home" aria-label="ZENYTH — home">
+      <span class="brand-mark" aria-hidden="true"><span>Z</span></span>
       <span class="brand-word">ZENYTH</span>
       <!-- PLACEHOLDER: clan tag -->
       <span class="brand-tag">[Z]</span>
     </a>
 
-    <nav class="nav-links" id="navLinks" aria-label="Main">
-      <a href="#roster">Roster</a>
-      <a href="#leadership">Leadership</a>
-      <a href="#rules">Rules</a>
-      <a href="#tryouts">Tryouts</a>
-      <a href="#about">About</a>
-      <!-- PLACEHOLDER: Discord invite link (also in hero, footer, affiliations) -->
-      <a class="btn btn-solid" href="#" data-placeholder="discord">Join Discord</a>
-    </nav>
-
-    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
-      <span></span><span></span>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+      <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle-text">MENU</span>
     </button>
+
+    <nav class="site-menu" id="site-menu" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#roster">Roster</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#rules">Rules</a></li>
+        <li><a href="#tryouts">Tryouts</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <!-- PLACEHOLDER: Discord invite link -->
+      <a class="btn btn-primary btn-nav" href="https://discord.gg/" target="_blank" rel="noopener">JOIN DISCORD</a>
+    </nav>
   </div>
 </header>
 
 <main id="main">
-  <section class="hero" id="top">
-    <div class="hero-glow" aria-hidden="true"></div>
-    <div class="hero-grain" aria-hidden="true"></div>
-    <div class="wrap hero-inner">
-      <img class="hero-mark" src="assets/zenyth-logo.png" alt="ZENYTH clan emblem" width="512" height="512">
-      <p class="kicker">ZENYTH · ROBLOX DUELING GROUNDS · SEASON 2026</p>
-      <h1>At the top<br><span class="chrome">there is one name</span></h1>
-      <p class="lede">ZENYTH is a dueling clan for players who want clean fights and real teammates. We train, we scrim, we hold our ground.</p>
-      <div class="cta-row">
-        <a class="btn btn-solid" href="#" data-placeholder="discord">Join the Discord</a>
-        <a class="btn btn-ghost" href="#tryouts">Apply for tryouts</a>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="shell hero-inner">
+      <div class="hero-halo" aria-hidden="true"></div>
+
+      <!-- CLAN EMBLEM: drop the real logo at assets/zenyth-logo.png (square PNG, black background) -->
+      <div class="hero-logo">
+        <img class="hero-logo-img" src="assets/zenyth-logo.png" alt="ZENYTH clan emblem" width="512" height="512" fetchpriority="high">
+        <span class="hero-fallback" aria-hidden="true"><span>Z</span></span>
       </div>
-      <a class="scroll-hint" href="#stats"><span></span>Scroll</a>
+
+      <p class="hero-kicker">ZENYTH · ROBLOX DUELING GROUNDS · SEASON 2026</p>
+
+      <h1 class="hero-title" id="hero-title">
+        <span>HIGHER THAN</span>
+        <span class="hero-title-accent">THE NOISE.</span>
+      </h1>
+
+      <p class="hero-copy">
+        ZENYTH is a Roblox Dueling Grounds clan that plays to improve, not to fill a server.
+        We scrim every week, coach every member, and keep one standard for everyone on the roster.
+      </p>
+
+      <div class="hero-actions">
+        <!-- PLACEHOLDER: Discord invite link -->
+        <a class="btn btn-primary" href="https://discord.gg/" target="_blank" rel="noopener">JOIN ZENYTH DISCORD</a>
+        <a class="btn btn-ghost" href="#tryouts">APPLY FOR TRYOUTS</a>
+      </div>
+
+      <a class="scroll-hint" href="#stats">
+        <span class="scroll-line" aria-hidden="true"></span>
+        <span>SCROLL TO THE PEAK</span>
+      </a>
     </div>
   </section>
 
-  <section class="stats" id="stats" aria-label="Clan numbers">
-    <div class="wrap stats-grid">
-      <!-- PLACEHOLDER: all four numbers (members, roster, war record, squads) -->
-      <div class="stat reveal"><b>0</b><span>Community members</span><small>Discord + in-game</small></div>
-      <div class="stat reveal"><b>0</b><span>Verified roster</span><small>Active duelists</small></div>
-      <div class="stat reveal"><b>0–0</b><span>Clan war record</span><small>Season 2026</small></div>
-      <div class="stat reveal"><b>0</b><span>Active squads</span><small>1v1 · 2v2 · frontline</small></div>
+  <!-- ===================== STATS ===================== -->
+  <section class="stats" id="stats" aria-label="Clan statistics">
+    <div class="shell stats-grid">
+
+      <div class="stat reveal">
+        <!-- PLACEHOLDER: member count -->
+        <p class="stat-value">0</p>
+        <h2 class="stat-label">Community Members</h2>
+        <p class="stat-note">Discord and Roblox group members combined.</p>
+      </div>
+
+      <div class="stat reveal">
+        <!-- PLACEHOLDER: roster count -->
+        <p class="stat-value">0</p>
+        <h2 class="stat-label">Verified Roster</h2>
+        <p class="stat-note">Players cleared for official clan matches.</p>
+      </div>
+
+      <div class="stat reveal">
+        <!-- PLACEHOLDER: war record -->
+        <p class="stat-value">0–0</p>
+        <h2 class="stat-label">Clan War Record</h2>
+        <p class="stat-note">Season 2026. Wins and losses, no edits.</p>
+      </div>
+
+      <div class="stat reveal">
+        <!-- PLACEHOLDER: squad count -->
+        <p class="stat-value">0</p>
+        <h2 class="stat-label">Active Squads</h2>
+        <p class="stat-note">1v1, 2v2 and front line lineups in rotation.</p>
+      </div>
+
     </div>
   </section>
 
-  <section class="sec" id="roster">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="kicker">The roster</p>
-        <h2>Who holds the ground</h2>
-        <p class="sec-sub">Every name here earned a seat. Ranks are reviewed after each clan war.</p>
-      </header>
+  <!-- ===================== ROSTER ===================== -->
+  <section class="section" id="roster" aria-labelledby="roster-title">
+    <div class="shell">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker"><span class="kicker-num">01</span> LIVE ROSTER</p>
+          <h2 class="section-title" id="roster-title">WHO HOLDS THE PEAK.</h2>
+          <p class="section-lede">Every name here earned a trial match. No seat is permanent.</p>
+        </div>
+        <!-- PLACEHOLDER: full roster page -->
+        <a class="link-more" href="#roster">FULL ROSTER <span aria-hidden="true">→</span></a>
+      </div>
 
-      <!-- PLACEHOLDER: 8 roster entries — name, role, rank -->
-      <div class="roster">
-        <article class="card member reveal">
+      <div class="roster-grid">
+        <!-- PLACEHOLDER: member names, roles and ranks -->
+        <article class="member reveal">
           <div class="avatar" aria-hidden="true"></div>
-          <h3>MEMBER NAME</h3>
-          <p class="role">1v1 Duelist</p>
-          <span class="chip">S</span>
+          <div class="member-body">
+            <h3 class="member-name">MEMBER NAME</h3>
+            <p class="member-role">1v1 Duelist</p>
+          </div>
+          <span class="rank" data-rank="S">S</span>
         </article>
-        <article class="card member reveal">
+
+        <article class="member reveal">
           <div class="avatar" aria-hidden="true"></div>
-          <h3>MEMBER NAME</h3>
-          <p class="role">1v1 Duelist</p>
-          <span class="chip">A</span>
+          <div class="member-body">
+            <h3 class="member-name">MEMBER NAME</h3>
+            <p class="member-role">2v2 Squad</p>
+          </div>
+          <span class="rank" data-rank="A">A</span>
         </article>
-        <article class="card member reveal">
+
+        <article class="member reveal">
           <div class="avatar" aria-hidden="true"></div>
-          <h3>MEMBER NAME</h3>
-          <p class="role">2v2 Squad</p>
-          <span class="chip">A</span>
+          <div class="member-body">
+            <h3 class="member-name">MEMBER NAME</h3>
+            <p class="member-role">Frontline</p>
+          </div>
+          <span class="rank" data-rank="A">A</span>
         </article>
-        <article class="card member reveal">
+
+        <article class="member reveal">
           <div class="avatar" aria-hidden="true"></div>
-          <h3>MEMBER NAME</h3>
-          <p class="role">2v2 Squad</p>
-          <span class="chip">B</span>
+          <div class="member-body">
+            <h3 class="member-name">MEMBER NAME</h3>
+            <p class="member-role">Academy</p>
+          </div>
+          <span class="rank" data-rank="B">B</span>
         </article>
-        <article class="card member reveal">
+
+        <article class="member reveal">
           <div class="avatar" aria-hidden="true"></div>
-          <h3>MEMBER NAME</h3>
-          <p class="role">Frontline Vanguard</p>
-          <span class="chip">S</span>
+          <div class="member-body">
+            <h3 class="member-name">MEMBER NAME</h3>
+            <p class="member-role">1v1 Duelist</p>
+          </div>
+          <span class="rank" data-rank="B">B</span>
         </article>
-        <article class="card member reveal">
+
+        <article class="member reveal">
           <div class="avatar" aria-hidden="true"></div>
-          <h3>MEMBER NAME</h3>
-          <p class="role">Frontline Vanguard</p>
-          <span class="chip">B</span>
+          <div class="member-body">
+            <h3 class="member-name">MEMBER NAME</h3>
+            <p class="member-role">2v2 Squad</p>
+          </div>
+          <span class="rank" data-rank="C">C</span>
         </article>
-        <article class="card member reveal">
+
+        <article class="member reveal">
           <div class="avatar" aria-hidden="true"></div>
-          <h3>MEMBER NAME</h3>
-          <p class="role">Academy Trialist</p>
-          <span class="chip">C</span>
+          <div class="member-body">
+            <h3 class="member-name">MEMBER NAME</h3>
+            <p class="member-role">Frontline</p>
+          </div>
+          <span class="rank" data-rank="A">A</span>
         </article>
-        <article class="card member reveal">
+
+        <article class="member reveal">
           <div class="avatar" aria-hidden="true"></div>
-          <h3>MEMBER NAME</h3>
-          <p class="role">Academy Trialist</p>
-          <span class="chip">C</span>
+          <div class="member-body">
+            <h3 class="member-name">MEMBER NAME</h3>
+            <p class="member-role">Academy</p>
+          </div>
+          <span class="rank" data-rank="C">C</span>
         </article>
       </div>
-      <p class="note reveal">Full roster and scrim log live in the Discord.</p>
+
+      <p class="section-foot">Roster sync is manual for now. Open seats are filled at the next tryout night.</p>
     </div>
   </section>
 
-  <section class="sec" id="leadership">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="kicker">Leadership</p>
-        <h2>The seats above</h2>
-        <p class="sec-sub">Four seats run ZENYTH. Each one answers for its own squad.</p>
-      </header>
+  <!-- ===================== LEADERSHIP ===================== -->
+  <section class="section section-alt" id="leadership" aria-labelledby="leadership-title">
+    <div class="shell">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker"><span class="kicker-num">02</span> THE CHAIN OF COMMAND</p>
+          <h2 class="section-title" id="leadership-title">FOUR SEATS. ONE STANDARD.</h2>
+          <p class="section-lede">A seat is open until a name earns it. Duties are fixed now, names come later.</p>
+        </div>
+        <p class="seat-state-tag">OPEN SEATS PENDING</p>
+      </div>
 
-      <!-- PLACEHOLDER: leader names + socials for each seat -->
       <div class="seats">
-        <article class="card seat reveal">
-          <span class="num">01</span>
-          <p class="role">Founder</p>
-          <h3>VACANT SEAT</h3>
-          <p>Sets the direction of the clan and signs off on every war.</p>
+        <!-- PLACEHOLDER: leadership names -->
+        <article class="seat reveal">
+          <div class="seat-top"><span class="seat-num">01</span><span class="seat-state">OPEN</span></div>
+          <p class="seat-role">FOUNDER</p>
+          <h3 class="seat-name">VACANT SEAT</h3>
+          <p class="seat-duty">Sets the vision, signs off on wars and holds the final call.</p>
         </article>
-        <article class="card seat reveal">
-          <span class="num">02</span>
-          <p class="role">Clan Leader</p>
-          <h3>VACANT SEAT</h3>
-          <p>Runs tryouts, ranks and the weekly training block.</p>
+
+        <article class="seat reveal">
+          <div class="seat-top"><span class="seat-num">02</span><span class="seat-state">OPEN</span></div>
+          <p class="seat-role">CLAN LEADER</p>
+          <h3 class="seat-name">VACANT SEAT</h3>
+          <p class="seat-duty">Runs the weekly scrim schedule and keeps the roster sharp.</p>
         </article>
-        <article class="card seat reveal">
-          <span class="num">03</span>
-          <p class="role">War Commander</p>
-          <h3>VACANT SEAT</h3>
-          <p>Calls scrims, builds match lineups and keeps the record.</p>
+
+        <article class="seat reveal">
+          <div class="seat-top"><span class="seat-num">03</span><span class="seat-state">OPEN</span></div>
+          <p class="seat-role">COMMANDER</p>
+          <h3 class="seat-name">VACANT SEAT</h3>
+          <p class="seat-duty">Calls the 2v2 and front line squads inside clan wars.</p>
         </article>
-        <article class="card seat reveal">
-          <span class="num">04</span>
-          <p class="role">Academy Head</p>
-          <h3>VACANT SEAT</h3>
-          <p>Trains new trialists until they are ready for the main roster.</p>
+
+        <article class="seat reveal">
+          <div class="seat-top"><span class="seat-num">04</span><span class="seat-state">OPEN</span></div>
+          <p class="seat-role">REGIONAL HEAD</p>
+          <h3 class="seat-name">VACANT SEAT</h3>
+          <p class="seat-duty">Handles tryout nights, academy growth and member questions.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="rules">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="kicker">Doctrine</p>
-        <h2>Three rules, no exceptions</h2>
-        <p class="sec-sub">Break one and you lose your seat. It stays that simple.</p>
-      </header>
-      <div class="doctrine">
-        <article class="card rule reveal">
-          <span class="num">I</span>
-          <h3>Hold the line</h3>
-          <p>You finish what you start. No leaving mid-duel, no quitting a losing round.</p>
-        </article>
-        <article class="card rule reveal">
-          <span class="num">II</span>
-          <h3>Respect the fight</h3>
-          <p>No trash talk after a loss, no excuses after a win. Clean words, clean record.</p>
-        </article>
-        <article class="card rule reveal">
-          <span class="num">III</span>
-          <h3>Train, then talk</h3>
-          <p>Skill earns a rank here, not volume. Show up to practice before you ask for more.</p>
-        </article>
+  <!-- ===================== DOCTRINE / RULES ===================== -->
+  <section class="section" id="rules" aria-labelledby="rules-title">
+    <div class="shell">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker"><span class="kicker-num">03</span> THE ZENYTH DOCTRINE</p>
+          <h2 class="section-title" id="rules-title">THREE RULES. NO SMALL PRINT.</h2>
+          <p class="section-lede">Read them once. They apply from your first trial match.</p>
+        </div>
+      </div>
+
+      <ol class="doctrine">
+        <li class="doctrine-card reveal">
+          <span class="doctrine-num" aria-hidden="true">01</span>
+          <h3 class="doctrine-title">SHOW UP READY</h3>
+          <p class="doctrine-copy">Be on time, warm up before the scrim, and stay in voice. A late player costs five people a match.</p>
+        </li>
+        <li class="doctrine-card reveal">
+          <span class="doctrine-num" aria-hidden="true">02</span>
+          <h3 class="doctrine-title">GUARD THE NAME</h3>
+          <p class="doctrine-copy">You carry ZENYTH in public lobbies and in chat. Play clean, talk clean, and settle disputes in the Discord.</p>
+        </li>
+        <li class="doctrine-card reveal">
+          <span class="doctrine-num" aria-hidden="true">03</span>
+          <h3 class="doctrine-title">CLIMB, THEN LIFT</h3>
+          <p class="doctrine-copy">Learn something every week and pass it down to the academy. Skill that stays private does not help the clan.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section section-alt" id="about" aria-labelledby="about-title">
+    <div class="shell about-grid">
+      <div class="reveal">
+        <p class="kicker"><span class="kicker-num">04</span> ABOUT ZENYTH</p>
+        <h2 class="section-title" id="about-title">BUILT FOR THE CLIMB.</h2>
+      </div>
+
+      <div class="about-body reveal">
+        <p>ZENYTH is a small Roblox Dueling Grounds clan with a simple aim: build a squad that gets better every season. We are new, so we do not claim old trophies or big numbers. What we do have is a schedule, a coaching plan and a place for players who take the game seriously.</p>
+        <p>The clan is run by its founder and a small command team. Every seat in the leadership section is open until a member earns it. Joining means weekly scrims, one-to-one practice on your weak matchups, and a real slot in clan wars when you are ready for it.</p>
+
+        <ul class="about-list">
+          <li><span>WEEKLY SCRIMS</span> Set nights, fixed teams, reviewed after.</li>
+          <li><span>COACHING</span> One-to-one work on movement, timing and matchups.</li>
+          <li><span>CLAN WARS</span> A path from academy trials to the main lineup.</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="about">
-    <div class="wrap about">
-      <div class="about-copy reveal">
-        <p class="kicker">About ZENYTH</p>
-        <h2>A clan, not a group chat</h2>
-        <p>ZENYTH plays Roblox Dueling Grounds. We are small on purpose. Every member is known by the people they fight beside, and every seat has a job.</p>
-        <p>Members get weekly training blocks, coached scrims, ranked clan wars and a review of their own footage. Trialists get a clear path from academy to main roster.</p>
+  <!-- ===================== TRYOUTS / JOIN ===================== -->
+  <section class="section join" id="tryouts" aria-labelledby="tryouts-title">
+    <div class="join-glow" aria-hidden="true"></div>
+    <div class="shell join-grid">
+
+      <div class="join-copy reveal">
+        <p class="kicker"><span class="kicker-num">05</span> TRYOUTS OPEN</p>
+        <h2 class="section-title" id="tryouts-title">TAKE THE FIRST STEP.</h2>
+        <p class="join-lede">Fill the form and we will review your application with the next tryout group. Then join the Discord, where tryout nights are posted and a commander will answer your questions.</p>
+
+        <div class="safety" role="note">
+          <p class="safety-title">SAFETY NOTICE</p>
+          <p>ZENYTH staff will never ask for your Roblox password, account PIN, email codes or ROBLOSECURITY cookie. Tryouts happen inside the game and in our Discord only.</p>
+        </div>
+
+        <ul class="join-points">
+          <li>No join fee and no paid ranks.</li>
+          <li>Trials are played, not bought.</li>
+          <li>Academy players get the same coaching as the main roster.</li>
+        </ul>
       </div>
-      <ul class="about-list reveal">
-        <li><b>Weekly scrims</b><span>Fixed schedule, fixed squads.</span></li>
-        <li><b>Coaching</b><span>Footage review after every war.</span></li>
-        <li><b>Clan wars</b><span>Ranked matches, record kept public.</span></li>
-        <li><b>Academy</b><span>A path in for new duelists.</span></li>
-      </ul>
+
+      <div class="form-wrap reveal">
+        <form class="tryout-form" id="tryout-form" novalidate>
+          <div class="field">
+            <label for="roblox-user">ROBLOX USERNAME</label>
+            <input type="text" id="roblox-user" name="robloxUsername" placeholder="Your exact Roblox username" autocomplete="username" required aria-describedby="roblox-user-error">
+            <p class="field-error" id="roblox-user-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="discord-user">DISCORD USERNAME</label>
+            <input type="text" id="discord-user" name="discordUsername" placeholder="name or name#0000" autocomplete="off" required aria-describedby="discord-user-error">
+            <p class="field-error" id="discord-user-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="primary-role">PRIMARY ROLE</label>
+            <select id="primary-role" name="primaryRole" required aria-describedby="primary-role-error">
+              <option value="">Select your role</option>
+              <option value="1v1 Duelist">1v1 Duelist</option>
+              <option value="2v2 Squad">2v2 Squad</option>
+              <option value="Frontline Vanguard">Frontline Vanguard</option>
+              <option value="Academy Trialist">Academy Trialist</option>
+            </select>
+            <p class="field-error" id="primary-role-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="experience">COMPETITIVE EXPERIENCE</label>
+            <textarea id="experience" name="experience" rows="4" placeholder="Past clans, tournaments, ranks, or simply what you want to improve." required aria-describedby="experience-error"></textarea>
+            <p class="field-error" id="experience-error" hidden></p>
+          </div>
+
+          <button class="btn btn-primary btn-submit" type="submit">SUBMIT APPLICATION</button>
+
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+
+        <!-- PLACEHOLDER: form endpoint — see TODO in script.js -->
+        <p class="form-note">Applications are checked by hand. Expect a reply in the Discord, not by email.</p>
+      </div>
+
     </div>
   </section>
 
-  <section class="sec tryouts" id="tryouts">
-    <div class="wrap tryouts-inner">
-      <header class="sec-head reveal">
-        <p class="kicker">Tryouts</p>
-        <h2>Claim a seat</h2>
-        <p class="sec-sub">Fill this in and join the Discord. A commander will book your trial match.</p>
-      </header>
-
-      <form class="form reveal" id="tryoutForm" novalidate>
-        <div class="field">
-          <label for="rblx">Roblox username</label>
-          <input id="rblx" name="rblx" type="text" autocomplete="username" placeholder="Your exact Roblox name" required>
-          <p class="err" data-for="rblx"></p>
-        </div>
-        <div class="field">
-          <label for="discord">Discord username</label>
-          <input id="discord" name="discord" type="text" placeholder="name or name#0000" required>
-          <p class="err" data-for="discord"></p>
-        </div>
-        <div class="field">
-          <label for="role">Primary role</label>
-          <select id="role" name="role" required>
-            <option value="">Pick one</option>
-            <option>1v1 Duelist</option>
-            <option>2v2 Squad</option>
-            <option>Frontline Vanguard</option>
-            <option>Academy Trialist</option>
-          </select>
-          <p class="err" data-for="role"></p>
-        </div>
-        <div class="field">
-          <label for="exp">Competitive experience</label>
-          <textarea id="exp" name="exp" rows="4" placeholder="Clans you played for, tournament results, anything that shows how you fight." required></textarea>
-          <p class="err" data-for="exp"></p>
-        </div>
-        <button class="btn btn-solid" type="submit">Send application</button>
-        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
-        <p class="safe">ZENYTH staff will never ask for your Roblox password, account PIN, email codes or ROBLOSECURITY cookie.</p>
-      </form>
-    </div>
-  </section>
-
-  <section class="sec affil" aria-label="Find ZENYTH">
-    <div class="wrap">
-      <p class="kicker reveal">Find ZENYTH</p>
-      <!-- PLACEHOLDER: all links below (Discord, Roblox group, YouTube, Instagram, TikTok) -->
-      <div class="affil-row reveal">
-        <a href="#" data-placeholder="discord">Discord</a>
-        <a href="#" data-placeholder="roblox">Roblox group</a>
-        <a href="#" data-placeholder="youtube">YouTube</a>
-        <a href="#" data-placeholder="instagram">Instagram</a>
-        <a href="#" data-placeholder="tiktok">TikTok</a>
+  <!-- ===================== AFFILIATIONS ===================== -->
+  <section class="affil" id="affiliations" aria-labelledby="affil-title">
+    <div class="shell">
+      <p class="kicker reveal" id="affil-title">FIND ZENYTH</p>
+      <div class="affil-grid">
+        <!-- PLACEHOLDER: all social links -->
+        <a class="affil-link reveal" href="https://discord.gg/" target="_blank" rel="noopener">DISCORD <span aria-hidden="true">↗</span></a>
+        <a class="affil-link reveal" href="https://www.roblox.com/" target="_blank" rel="noopener">ROBLOX GROUP <span aria-hidden="true">↗</span></a>
+        <a class="affil-link reveal" href="https://www.youtube.com/" target="_blank" rel="noopener">YOUTUBE <span aria-hidden="true">↗</span></a>
+        <a class="affil-link reveal" href="https://www.instagram.com/" target="_blank" rel="noopener">INSTAGRAM <span aria-hidden="true">↗</span></a>
+        <a class="affil-link reveal" href="https://www.tiktok.com/" target="_blank" rel="noopener">TIKTOK <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
+
 </main>
 
-<footer class="foot">
-  <div class="wrap foot-grid">
-    <div class="foot-brand">
-      <img src="assets/zenyth-logo.png" alt="" width="36" height="36">
-      <p class="brand-word">ZENYTH</p>
-      <p class="tag">At the top there is one name.</p>
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="shell footer-grid">
+
+    <div class="footer-brand">
+      <a class="brand" href="#home" aria-label="ZENYTH — back to top">
+        <img class="brand-logo" src="assets/zenyth-logo.png" alt="ZENYTH clan emblem" width="32" height="32">
+        <span class="brand-mark" aria-hidden="true"><span>Z</span></span>
+        <span class="brand-word">ZENYTH</span>
+        <!-- PLACEHOLDER: clan tag -->
+        <span class="brand-tag">[Z]</span>
+      </a>
+      <p class="footer-tagline">Roblox Dueling Grounds clan. One peak, one name, no passengers.</p>
     </div>
-    <nav aria-label="Footer">
-      <h4>Clan</h4>
-      <a href="#roster">Roster</a>
-      <a href="#leadership">Leadership</a>
-      <a href="#rules">Rules</a>
-      <a href="#tryouts">Tryouts</a>
+
+    <nav class="footer-col" aria-label="Footer">
+      <h2 class="footer-title">CLAN</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#roster">Roster</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#rules">Rules</a></li>
+        <li><a href="#tryouts">Tryouts</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
     </nav>
-    <div>
-      <h4>Links</h4>
-      <a href="#" data-placeholder="discord">Discord</a>
-      <a href="#" data-placeholder="roblox">Roblox group</a>
-      <a href="#" data-placeholder="youtube">YouTube</a>
+
+    <div class="footer-col">
+      <h2 class="footer-title">AFFILIATIONS</h2>
+      <ul>
+        <!-- PLACEHOLDER: all social links -->
+        <li><a href="https://discord.gg/" target="_blank" rel="noopener">Discord Server</a></li>
+        <li><a href="https://www.roblox.com/" target="_blank" rel="noopener">Roblox Group</a></li>
+        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+      </ul>
     </div>
-    <div>
-      <h4>Servers</h4>
+
+    <div class="footer-col footer-meta">
+      <h2 class="footer-title">SERVER REGIONS</h2>
       <!-- PLACEHOLDER: server regions -->
-      <p class="muted">NA EAST · EU WEST · ASIA</p>
-      <!-- PLACEHOLDER: clan tag -->
-      <p class="muted">Tag [Z]</p>
+      <p class="footer-regions">NA EAST · EU WEST · ASIA</p>
+      <p class="footer-regions-note">Regions listed here are placeholders until squads are confirmed.</p>
     </div>
+
   </div>
-  <div class="wrap foot-bottom">
-    <p>© 2026 ZENYTH. All rights reserved.</p>
-    <p class="muted">ZENYTH is an independent community clan. We are not affiliated with, endorsed by, or sponsored by Roblox Corporation or the developers of Roblox Dueling Grounds. Roblox is a trademark of Roblox Corporation.</p>
+
+  <div class="shell footer-bottom">
+    <p class="copyright">© 2026 ZENYTH. All rights reserved.</p>
+    <p class="disclaimer">ZENYTH is an independent gaming clan. ZENYTH is not affiliated with, endorsed by or sponsored by Roblox Corporation or the developers of Roblox Dueling Grounds. Roblox and related marks belong to Roblox Corporation.</p>
   </div>
 </footer>
 
